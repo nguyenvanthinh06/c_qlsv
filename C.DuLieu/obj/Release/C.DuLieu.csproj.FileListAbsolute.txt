@@ -1,0 +1,9 @@
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Release\C.DuLieu.dll
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Release\C.DuLieu.pdb
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Release\D.ThongTin.dll
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Release\D.ThongTin.pdb
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Release\C.DuLieu.csproj.AssemblyReference.cache
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Release\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Release\C.DuLieu.csproj.Up2Date
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Release\C.DuLieu.dll
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Release\C.DuLieu.pdb

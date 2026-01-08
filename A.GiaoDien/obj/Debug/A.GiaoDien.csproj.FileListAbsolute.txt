@@ -1,0 +1,702 @@
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\Vi Du\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csprojResolveAssemblyReference.cache
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.Cache
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csprojResolveAssemblyReference.cache
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDiemChinh.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.Cache
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csprojResolveAssemblyReference.cache
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDiemChinh.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.Cache
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csprojResolveAssemblyReference.cache
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.Cache
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKeSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKePhoDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKePhoDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKeSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKePhoDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKeSinhVien.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\stdole.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKePhoDiem.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKeSinhVien.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Shared.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\stdole.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKePhoDiem.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKeSinhVien.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.AssemblyReference.cache
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.BaoCao.BaoCao.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhap.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DangNhapCoSoDuLieu.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHeDaoTao.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachHocKy.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoa.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachKhoaHoc.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachLopHoc.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachMonHoc.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachNganhDaoTao.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachSinhVien.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DanhSachTaiKhoan.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.DoiMatKhau.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.GiaoDienChinh.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.HocBong_DSSV.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.KetQuaHocTapCuaSinhVien.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.KhoaHoc.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.MonHoc.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.NhapDiem.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.Properties.Resources.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHeDaoTao.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyHocKy.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyKhoa.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyLopHoc.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyNganhDaoTao.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLySinhVien.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.QuanLyTaiKhoan.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.RaTruong_DSSV.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKePhoDiem.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.ThongKeSinhVien.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.ThongTin.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.TrangChu.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.TroGiup.resources
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.GenerateResource.cache
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.exe
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.pdb
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\A.GiaoDien.exe.config
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\A.GiaoDien.exe
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\A.GiaoDien.pdb
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\B.ThaoTac.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\D.ThongTin.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\C.DuLieu.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\stdole.dll
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\B.ThaoTac.pdb
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\D.ThongTin.pdb
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\bin\Debug\C.DuLieu.pdb
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.CoreCompileInputs.cache
+d:\dhtx\c#\QuanLySinhVien_1\A.GiaoDien\obj\Debug\A.GiaoDien.csproj.Up2Date

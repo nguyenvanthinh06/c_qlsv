@@ -1,0 +1,11 @@
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\bin\Release\B.ThaoTac.dll
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\bin\Release\B.ThaoTac.pdb
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\bin\Release\C.DuLieu.dll
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\bin\Release\D.ThongTin.dll
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\bin\Release\C.DuLieu.pdb
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\bin\Release\D.ThongTin.pdb
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\obj\Release\B.ThaoTac.csproj.AssemblyReference.cache
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\obj\Release\B.ThaoTac.csproj.CoreCompileInputs.cache
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\obj\Release\B.ThaoTac.csproj.Up2Date
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\obj\Release\B.ThaoTac.dll
+D:\dhtx\c#\QuanLySinhVien_1\B.ThaoTac\obj\Release\B.ThaoTac.pdb

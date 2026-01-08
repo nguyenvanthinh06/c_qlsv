@@ -1,0 +1,698 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|d:\\vb2-cntt14\\visual-studio-2022\\csharp\\duancsdl\\new folder\\detai_quanlysinhvien\\a.giaodien\\ratruong_dssv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\ratruong_dssv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\ratruong_dssv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\ratruong_dssv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC238D76-2CF3-4458-B0C8-CDB0E632BE38}|B.ThaoTac\\B.ThaoTac.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\b.thaotac\\sinhvien_b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC238D76-2CF3-4458-B0C8-CDB0E632BE38}|B.ThaoTac\\B.ThaoTac.csproj|solutionrelative:b.thaotac\\sinhvien_b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\c.dulieu\\sinhvien_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|solutionrelative:c.dulieu\\sinhvien_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\c.dulieu\\nganhdaotao_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|solutionrelative:c.dulieu\\nganhdaotao_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176B59F6-CFC2-4084-97F0-01BBB0985BC4}|D.ThongTin\\D.ThongTin.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\d.thongtin\\bangdiem_thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176B59F6-CFC2-4084-97F0-01BBB0985BC4}|D.ThongTin\\D.ThongTin.csproj|solutionrelative:d.thongtin\\bangdiem_thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\ketquahoctapcuasinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\ketquahoctapcuasinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\c.dulieu\\bangdiem_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|solutionrelative:c.dulieu\\bangdiem_c.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\nhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\nhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\nhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\nhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC238D76-2CF3-4458-B0C8-CDB0E632BE38}|B.ThaoTac\\B.ThaoTac.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\b.thaotac\\bangdiem_b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC238D76-2CF3-4458-B0C8-CDB0E632BE38}|B.ThaoTac\\B.ThaoTac.csproj|solutionrelative:b.thaotac\\bangdiem_b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachlophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachlophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlysinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlysinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlynganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlynganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlylophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlylophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlykhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlykhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlyhocky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlyhocky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\quanlyhedaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\quanlyhedaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\thongkesinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\thongkesinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\thongkephodiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\thongkephodiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\c.dulieu\\ketnoi_csdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FF7377-7D89-48E5-A963-2EA1CC906DCC}|C.DuLieu\\C.DuLieu.csproj|solutionrelative:c.dulieu\\ketnoi_csdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176B59F6-CFC2-4084-97F0-01BBB0985BC4}|D.ThongTin\\D.ThongTin.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\d.thongtin\\doidiem_thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176B59F6-CFC2-4084-97F0-01BBB0985BC4}|D.ThongTin\\D.ThongTin.csproj|solutionrelative:d.thongtin\\doidiem_thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176B59F6-CFC2-4084-97F0-01BBB0985BC4}|D.ThongTin\\D.ThongTin.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\d.thongtin\\dangnhap_thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176B59F6-CFC2-4084-97F0-01BBB0985BC4}|D.ThongTin\\D.ThongTin.csproj|solutionrelative:d.thongtin\\dangnhap_thongtin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachkhoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachkhoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\dangnhapcosodulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\dangnhapcosodulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachhedaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachhedaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachhocky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachhocky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachkhoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachmonhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachnganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachnganhdaotao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\danhsachtaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\danhsachtaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\doimatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\hocbong_dssv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\hocbong_dssv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\giaodienchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\giaodienchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\thongkesinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\thongkesinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\a.giaodien\\baocao\\sinhvien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{F3E856A2-4275-45C4-B133-FDA3502B586D}|A.GiaoDien\\A.GiaoDien.csproj|solutionrelative:a.giaodien\\baocao\\sinhvien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 611,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GiaoDienChinh.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\GiaoDienChinh.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\GiaoDienChinh.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\GiaoDienChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T02:29:22.807Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DangNhap_ThongTin.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\D.ThongTin\\DangNhap_ThongTin.cs",
+              "RelativeDocumentMoniker": "D.ThongTin\\DangNhap_ThongTin.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\D.ThongTin\\DangNhap_ThongTin.cs",
+              "RelativeToolTip": "D.ThongTin\\DangNhap_ThongTin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:55.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BangDiem_ThongTin.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\D.ThongTin\\BangDiem_ThongTin.cs",
+              "RelativeDocumentMoniker": "D.ThongTin\\BangDiem_ThongTin.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\D.ThongTin\\BangDiem_ThongTin.cs",
+              "RelativeToolTip": "D.ThongTin\\BangDiem_ThongTin.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:53.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DangNhap.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:13.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RaTruong_DSSV.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\RaTruong_DSSV.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\RaTruong_DSSV.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\RaTruong_DSSV.cs [Design]",
+              "RelativeToolTip": "A.GiaoDien\\RaTruong_DSSV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:01.432Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "KetNoi_CSDL.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\KetNoi_CSDL.cs",
+              "RelativeDocumentMoniker": "C.DuLieu\\KetNoi_CSDL.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\KetNoi_CSDL.cs",
+              "RelativeToolTip": "C.DuLieu\\KetNoi_CSDL.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:13:54.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BangDiem_B.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\B.ThaoTac\\BangDiem_B.cs",
+              "RelativeDocumentMoniker": "B.ThaoTac\\BangDiem_B.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\B.ThaoTac\\BangDiem_B.cs",
+              "RelativeToolTip": "B.ThaoTac\\BangDiem_B.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:14:09.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NhapDiem.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\NhapDiem.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\NhapDiem.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\NhapDiem.cs",
+              "RelativeToolTip": "A.GiaoDien\\NhapDiem.cs",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAiwHkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T23:54:13.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NhapDiem.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\NhapDiem.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\NhapDiem.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\NhapDiem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T00:50:24.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BangDiem_C.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\BangDiem_C.cs",
+              "RelativeDocumentMoniker": "C.DuLieu\\BangDiem_C.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\BangDiem_C.cs",
+              "RelativeToolTip": "C.DuLieu\\BangDiem_C.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T01:00:09.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DangNhap.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DangNhap.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DangNhap.cs",
+              "RelativeToolTip": "A.GiaoDien\\DangNhap.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAewEIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T02:48:58.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RaTruong_DSSV.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\RaTruong_DSSV.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\RaTruong_DSSV.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\RaTruong_DSSV.cs",
+              "RelativeToolTip": "A.GiaoDien\\RaTruong_DSSV.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAIAwwDYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T09:29:21.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NganhDaoTao_C.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\NganhDaoTao_C.cs",
+              "RelativeDocumentMoniker": "C.DuLieu\\NganhDaoTao_C.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\NganhDaoTao_C.cs",
+              "RelativeToolTip": "C.DuLieu\\NganhDaoTao_C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T09:30:43.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DangNhapCoSoDuLieu.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DangNhapCoSoDuLieu.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DangNhapCoSoDuLieu.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DangNhapCoSoDuLieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:12.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DanhSachHeDaoTao.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachHeDaoTao.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachHeDaoTao.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachHeDaoTao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:10.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DanhSachHocKy.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachHocKy.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachHocKy.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachHocKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:09.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DanhSachKhoa.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachKhoa.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachKhoa.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachKhoa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:08.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DanhSachMonHoc.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachMonHoc.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachMonHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachMonHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:03.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DanhSachNganhDaoTao.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachNganhDaoTao.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachNganhDaoTao.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachNganhDaoTao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:02.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "KhoaHoc.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\KhoaHoc.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\KhoaHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\KhoaHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:50.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MonHoc.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\MonHoc.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\MonHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\MonHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:48.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\TrangChu.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\TrangChu.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\TrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:39.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuanLyHocKy.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyHocKy.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLyHocKy.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyHocKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:11.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLyHeDaoTao.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyHeDaoTao.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLyHeDaoTao.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyHeDaoTao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:09.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ThongTin.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongTin.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\ThongTin.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongTin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:06.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ThongKePhoDiem.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongKePhoDiem.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\ThongKePhoDiem.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongKePhoDiem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:11:03.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QuanLyTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyTaiKhoan.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLyTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:10:59.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuanLySinhVien.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLySinhVien.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLySinhVien.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLySinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:10:57.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuanLyNganhDaoTao.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyNganhDaoTao.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLyNganhDaoTao.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyNganhDaoTao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:10:55.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuanLyLopHoc.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyLopHoc.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLyLopHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyLopHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:10:53.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "HocBong_DSSV.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\HocBong_DSSV.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\HocBong_DSSV.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\HocBong_DSSV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:10:19.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DoiMatKhau.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DoiMatKhau.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DoiMatKhau.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DoiMatKhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:10:14.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DanhSachTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachTaiKhoan.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:09:51.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KetQuaHocTapCuaSinhVien.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\KetQuaHocTapCuaSinhVien.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\KetQuaHocTapCuaSinhVien.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\KetQuaHocTapCuaSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:09:15.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DanhSachLopHoc.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachLopHoc.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachLopHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachLopHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:12:39.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SinhVien_C.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\SinhVien_C.cs",
+              "RelativeDocumentMoniker": "C.DuLieu\\SinhVien_C.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\C.DuLieu\\SinhVien_C.cs",
+              "RelativeToolTip": "C.DuLieu\\SinhVien_C.cs",
+              "ViewState": "AgIAAJcCAAAAAAAAAAAUwNECAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:12:06.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DanhSachSinhVien.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachSinhVien.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachSinhVien.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T01:28:15.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ThongKeSinhVien.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongKeSinhVien.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\ThongKeSinhVien.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongKeSinhVien.cs",
+              "RelativeToolTip": "A.GiaoDien\\ThongKeSinhVien.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:12:43.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuanLyKhoa.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyKhoa.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\QuanLyKhoa.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\QuanLyKhoa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:12:35.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SinhVien_B.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\B.ThaoTac\\SinhVien_B.cs",
+              "RelativeDocumentMoniker": "B.ThaoTac\\SinhVien_B.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\B.ThaoTac\\SinhVien_B.cs",
+              "RelativeToolTip": "B.ThaoTac\\SinhVien_B.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:12:24.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ThongKeSinhVien.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongKeSinhVien.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\ThongKeSinhVien.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\ThongKeSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T15:58:24.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DoiDiem_ThongTin.cs",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\D.ThongTin\\DoiDiem_ThongTin.cs",
+              "RelativeDocumentMoniker": "D.ThongTin\\DoiDiem_ThongTin.cs",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\D.ThongTin\\DoiDiem_ThongTin.cs",
+              "RelativeToolTip": "D.ThongTin\\DoiDiem_ThongTin.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:12:18.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SinhVien.rpt",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\BaoCao\\SinhVien.rpt",
+              "RelativeDocumentMoniker": "A.GiaoDien\\BaoCao\\SinhVien.rpt",
+              "ToolTip": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\BaoCao\\SinhVien.rpt",
+              "RelativeToolTip": "A.GiaoDien\\BaoCao\\SinhVien.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAiGSURBVFhHjVdLc1THFf66\u002B/Z9zB2NNJJGQgiEACFhAzE2lCEEJyauFDaLJItUZRtv4qqskvIPoPgNXvkHZEWlKnFVUpWFDV4kOAVxCbBicBBCI6EXkkbzvq\u002B\u002BndMzI4EsiXBG576m53zf/br7nCOG75nWmk9NwQqCBcv3bVEWbMeYl1mitHbrkTpzZn/EGEs6j3damv6cwN7ZEfyrr77LST87nHHFCBN8wBKCK7w6iTgMo421Ri1U4cNivDT75ObN6Nq1a2nn6\u002BeWpifpeGRH4Pv35w9GSH/k\u002B\u002B5PLMHfoLewyV\u002BZQBBE9fX1xlKikj\u002Bvlcs3PN29/sEHx4waujNkm\u002B0IfO/e7BFtWe/15v0rnivOOba0OWO88/Wethm9Wm0mcwulZhDHXzSj9HMdR3fSZmPhypXzlc6QbbaDwL\u002B/WR7jPH1/sD/zy2zGvuA50qFZeDUCdChXm3p\u002BsaQbQfSfMIpvJ4m\u002BEQfxvQpfnS6QQJcuXdq2Ll4amBl\u002B5o9m4Pve5v4CfwI3JKQlWFfW5b7nHHVt\u002BS4NvcIlezubZgefAW578HPbk8ALoXcY7RRzNBedk95yLjgIHH7GdrJZt7/Ld9/wPe\u002BC9PyLvaIw8tmdpxkatxX\u002B/0q7p7WxyQ1w55EhQKEd2zIkeMZ1/IznjNqOOOMI\u002BWMmnTEW1fLXr1/fwn1lAptAW26e0cXmfZq2H2o6q5R2HRGRFueeYzkZxx5xbXFBWjjlar0feF20o74KgQ5A\u002B9IAtm/MOaVPnCYtT7SC0imMuIJkoLUA15HwfVLCk1lSYtCVok8Knc2etl\u002BcAvOT53OyaQam5VsXbW8/a4MnOkFdNVBVVVSTGkIV0fcaFoHbUsBxLBC4ISE8WhOu59hCCGuMYmwa/9nHdzPn/3DLPfPbOxJX9fcUIThDz3wIdNNT8qYKsBgt4x\u002B1f\u002BKva3/DZyt/wYPaA5SjclsJ82sa17p4ifED\u002B\u002BTJib7cxPgBPvqreHLo/kytt9KIvTDWFuV1pmhODaCZVjPNJriRvJbW8UytYiZ8gsnaJL4sfYnb5dt4VH\u002BEGqkRqbhD2BDpoO1inKbpF8LDZWGxi3CS049XakcXS3FftRG7YaRYokhsQm4H0khShSANUU4rKKkSAh1gmZSYrEzixtoXuLVxC8vBMhpJgxZjm/wmkd1MfPi7j8/nHOa5nA/7nhgnxU8GoX4tiDFSDVR3tZHwZqBYlBCwDlFDFWt6DWVUUNc11Oltl5tLKNZmsZGUaS1USaGYZo7D5S4sJpEqhihWcRKrScqOD7MuZj/55BNlCPBTB8XscK9V7slZTrcnRqTgE0Gcjs4/C3oeztX5/Zkq\u002B\u002BZJBd/NVzCz/gzF\u002BiJmoyLW1RoiHcEmAFsbkBSL9QXcW7\u002BLL5Y/x9frX2OuNodm3CQFdxbDTRO/\u002BfD3VZWGy66dLnd5bIOyaOK7IhcnyG7U00xxJWLzq002t1rBUjqHJczimZhHiAC0AdEkqRcri5hbL6JZa6JBvlHdoLpMCSm1sT8zTCRdqITKUpJMRlGyXYGldGHJc9VMwYumcra\u002B3ZNlX/d1senBvFUqdFspJTTUQ\u002BDJssK3xQamimt4sFzEw8o0HoX/xWw4i9XqKqKVEGohgZpPEMwFiFcpN9Q19QeUH2j6WjtiF\u002BO/vnCheevv1zf\u002B9Md/zZeK61N5D3cLOfHdkUF7fWLYSY8Mebor46ASSDxdEJh\u002BkuDR01U8KM1gqvEtHjYeYrG0gOZiADWnYM1ZyC13o69WQD7pJyU4FE1Pi8AuM9Ha99Sx6KGhBaWUGzieW/dcWevJ2vFg3tHHhiTGhmwM93nwMIi0NIpo9jgaK32oVYFa0KQmhMBrCWRT4qB9CO\u002BNvo\u002B39p3Dwa5DcGmLvay0bSYebdqmjz46G0uI2OJWTBlM9XRJPdQrMVKQOFSw4VvdQHMI6epRJM8OIFrrQdTgSENGO9jFSPYwTg68ibcOnMNY/wT6swOgdoIK1N4Zf8c3tm1rzrmWFgMVEqpqEvt6LIwNcmSpzPK0lzrWUTAioZcOQ1dysGMfedmHtw9dxDvjP8XYvgkM9Awgm8lQZaRXEqb27K7CntSIRKvxoL4QrmTwHSJH\u002BV1YNtX8HFhzGNbaOHpKpzAmz\u002BOHo5dwYv9pHOw/hO6uHNUAD1JKirElcue83fbWhsw0PtQPmkPrhhEpLiQVmwxsNQA/OILB8Ac4njmHcyMXSaVxFHoK9OY\u002BFSKbyFutlzBm4HfLBnsTMKPpV4q8QdtwrQ6EiSFhwabgXQQykO3HePc4jve\u002BhrHCMQLvR9YncNvuyG7St3FzaN3usD0JGOAw0SjVKcOVGeZKFlJmI5e1CcjsCgeHB3wc7s9jON\u002BHvlye1ohv1hCB0/TRhypAC7ydAsxhpwY7CDAWMUqdLKY8VaM3XyprFEsc8xUKTCuatiYO9ElQnmhtz5GCS4Q86gEz1IA41Ii8ILt5cYO76bvYNgKffnpHPt3QznrA3fky5ZQSYys1yvPMAHs4uk/i\u002BBAn15jYp3GkwDDQLdDtS3iu3XLTBTkdb19bsCQpYtbRLoK/8EQz266KiK6acRrWg3S1Hqg5UqLoSl0cyKE4nMeT4R49M9gVP\u002B7NxI8pVz2WQk0zqGmdptOkXMspo9G543RNPeJ0otSMogySsLQZRce29GhrRXb16lX\u002B\u002BuXLTp4NHFCav8mFc0IzcQiaGn2zI3lK21EknKWKpwktR6UFp\u002BwnOAXbu9oZM6k4SnQUxsmtWEV3e2X46OzZs1SutmcHduOGFqEzleNMDirm9lNnl2OM/j1mitSBllykmtO7xkGrzxBWoq3Oj19m5l8hKteq1mguopuvXD5xYoOCtli/SMCs2NZE3bx5U0ZRXpiOtlIRrTG5nNJxrDSVUx3S9mj2R3ssq71tw7aThTNn1LUOOAD8Dx73TDbvSpK\u002BAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-07-02T07:06:02.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DanhSachKhoaHoc.cs [Design]",
+              "DocumentMoniker": "D:\\VB2-CNTT14\\Visual-Studio-2022\\Csharp\\DuAnCSDL\\New folder\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachKhoaHoc.cs",
+              "RelativeDocumentMoniker": "A.GiaoDien\\DanhSachKhoaHoc.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\DuAnCuoiKy\\02_7_2025\\DeTai_QuanLySinhVien\\DeTai_QuanLySinhVien\\A.GiaoDien\\DanhSachKhoaHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T00:57:24.999Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 149,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 721,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.csprojResolveAssemblyReference.cache
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.csprojResolveAssemblyReference.cache
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\D.ThongTin\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\D.ThongTin\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\D.ThongTin\obj\Debug\D.ThongTin.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\D.ThongTin\obj\Debug\D.ThongTin.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\D.ThongTin\obj\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\D.ThongTin\obj\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\D.ThongTin\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\D.ThongTin\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\D.ThongTin\obj\Debug\D.ThongTin.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\D.ThongTin\obj\Debug\D.ThongTin.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\D.ThongTin\obj\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\D.ThongTin\obj\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\D.ThongTin\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\D.ThongTin\obj\Debug\D.ThongTin.pdb
+d:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\bin\Debug\D.ThongTin.dll
+d:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\bin\Debug\D.ThongTin.pdb
+d:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Debug\D.ThongTin.dll
+d:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Debug\D.ThongTin.pdb
+d:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Debug\D.ThongTin.csprojResolveAssemblyReference.cache

@@ -1,0 +1,6 @@
+D:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\bin\Release\D.ThongTin.dll
+D:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\bin\Release\D.ThongTin.pdb
+D:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Release\D.ThongTin.csproj.AssemblyReference.cache
+D:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Release\D.ThongTin.csproj.CoreCompileInputs.cache
+D:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Release\D.ThongTin.dll
+D:\dhtx\c#\QuanLySinhVien_1\D.ThongTin\obj\Release\D.ThongTin.pdb

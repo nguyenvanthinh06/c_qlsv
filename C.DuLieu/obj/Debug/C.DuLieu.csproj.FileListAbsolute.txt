@@ -1,0 +1,109 @@
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csprojResolveAssemblyReference.cache
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csprojResolveAssemblyReference.cache
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+E:\HOC TAP\HOC KY 8 BLOG 2\C#\BaiTapLon\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csprojResolveAssemblyReference.cache
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\010\Thu3\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csprojResolveAssemblyReference.cache
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+E:\HOC TAP - DHXD\HOC KY 8 BLOG 2\Do An SQL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Cpp\DuAnCSDL\doancsdl\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien - Copy\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien2\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien3\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\DeTai_QuanLySinhVien1\C.DuLieu\obj\Debug\C.DuLieu.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+C:\Users\admin\Desktop\DuAnCuoiKy\02_7_2025\DeTai_QuanLySinhVien\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\C.DuLieu.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\bin\Debug\D.ThongTin.pdb
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.dll
+D:\VB2-CNTT14\Visual-Studio-2022\Csharp\DuAnCSDL\New folder\DeTai_QuanLySinhVien\C.DuLieu\obj\Debug\C.DuLieu.pdb
+d:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Debug\C.DuLieu.dll
+d:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Debug\C.DuLieu.pdb
+d:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Debug\D.ThongTin.dll
+d:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\bin\Debug\D.ThongTin.pdb
+d:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Debug\C.DuLieu.dll
+d:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Debug\C.DuLieu.pdb
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Debug\C.DuLieu.csproj.AssemblyReference.cache
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Debug\C.DuLieu.csproj.CoreCompileInputs.cache
+D:\dhtx\c#\QuanLySinhVien_1\C.DuLieu\obj\Debug\C.DuLieu.csproj.Up2Date
